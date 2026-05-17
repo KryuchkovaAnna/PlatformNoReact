@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="RU">
+<head>
+<meta charset="UTF-8">
+<meta name="description" content="Интерактивная образовательная платформа">
+<meta name ="keywords" content="Видеокурсы, уроки, физика, ЕГЭ, задачи, цифровая лаборатория">
+<meta name = "robots" content="noindex">
+<meta name = "author" content="Kryuchkova Anna">
+<meta name = "address" content="akriuchkova@sfedu.ru">
+<meta http-equiv="creation-date" content = "Fri, 14 Nov 2025 19:30:00 GMT">
+<meta http-equiv="Content-Language" content="ru">
+<meta http-equiv="refresh" content="600">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel ="stylesheet" href="../style/normalize.css">
+<link rel="stylesheet" href="../style/style.css"> 
+<title> Мир вокруг нас - Физика </title>
+</head>
+<body class="fone">
+    <main id = "mainConteiner">
+        <div class="menu">
+            <div class="menu-left">
+                <a href = "index.html">
+                    <img class = "my_logo" src="../Pictures/logo.png" alt="Главная страница" class="home-icon">
+                </a> 
+            </div>
+            <div class="menu-center">
+                <a href = "course.html">Курсы</a>
+                <a href = "digital laboratory.html">Цифровая лаборатория</a>
+                <a href = "game.html">Игры</a>
+                <a href="team.html">Команда проекта</a>
+                <a href="shop.html">Магазин</a>
+            </div>
+            <div class = "menu-right">
+                <a href = "https://vk.com/club225993895">
+                    <img class = "logo" src="../Pictures/logovk.png">
+                </a>
+                <a href="https://t.me/+08533EDx4WpjOGEy">
+                    <img class="logo" src="../Pictures/logotg.png">
+                </a>
+                <a href="enter.html">
+                    <img class="logo" src="../Pictures/enter.png">
+                </a>
+                <img class = "logo" src="../Pictures/reserch.png">
+            </div>
+        </div>
+        <div class="general_picture">
+            <img src="../Pictures/generalPictures1.jpg">
+            <div class="CTA">
+                <h1>Если физика — проблема, вы по адресу</h1>
+            </div>
+        </div>
+        <div class="acquaintance">
+            <h1>Кто Вы?</h1>
+            <p>Выберите роль, и мы покажем решение, созданное именно для вас.</p>
+            <div class="acquaintance_button">
+                <button class="school-button">
+                    <i class="fa-solid fa-school"></i>
+                    <span>Школа</span>
+                </button>
+                <button class="teacher-button">
+                    <i class="fa-solid fa-chalkboard-user"></i>
+                    <span>Учитель</span>
+                </button>
+                <button class="pupil-button">
+                    <i class="fa-solid fa-user-graduate"></i>
+                    <span>Школьник</span>
+                </button>
+                <button class="parent-button">
+                    <i class="fa-solid fa-people-group"></i>
+                    <span>Родитель</span>
+                </button>
+            </div>
+        </div>
+        <section class="cta-section">
+             <div class="cta-scroll-container" id="ctaScrollContainer">
+                <div class="cta-slide" data-slide="school">
+                    <div class="cta-content">
+                        <img src="../Pictures/biophysics.jpeg" alt="Школа">
+                        <div class="cta-text">
+                            <h3>В школе нет учителя физики?</h3>
+                            <p>Подключите программу «Тьютор» — готовые уроки, практика и 
+                                отчётность по ФГОС. Дети занимаются, школа спокойна.
+                            </p>
+                            <button id="goToTytor" class="cta-btn">Узнать о программе для школ</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="cta-slide" data-slide="teacher">
+                    <div class="cta-content">
+                        <img src="..//Pictures/lessonNight.png" alt="Учитель ночью">
+                        <div class="cta-text">
+                            <h3>Готовитесь к уроку ночью? Хватит!</h3>
+                            <p>Забирайте готовые конспекты, презентации, видео и 
+                                интерактивные задания. Всё соответствует ФГОС, выверено 
+                                методистами. Заходите в личный кабинет и берите готовый 
+                                урок — экономьте 5–10 часов в неделю.
+                            </p>
+                            <button id ="goToLessons" class="cta-btn">Попробовать платформу бесплатно</button>
+                        </div>
+                        <img src="../Pictures/lessonNight2.png" alt="Урок готов">
+                    </div>
+                </div>
+                <div class="cta-slide" data-slide="pupil">
+                    <div class="cta-content">
+                        <img src="../Pictures/school3.jpg" alt="Школьник">
+                        <div class="cta-text">
+                            <h3>Есть проблемы с физикой? Перестань её бояться — пусть теперь
+                                 она боится тебя.
+                            </h3>
+                            <p>Игры, опыты, понятные видосы и практика без скуки. Заходи и 
+                                начни понимать физику, а не зубрить.
+                            </p>
+                            <button id="goToGame" class="cta-btn">Пройти первый квест</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="cta-slide" data-slide="parent">
+                    <div class="cta-content">
+                        <img src="../Pictures/proectnaya_smena.jpg" alt="Родитель">
+                        <div class="cta-text">
+                            <h3>Ваш школьник терпеть не может физику? Мы знаем, как это исправить.</h3>
+                            <p>Увлекательные видео, настольные игры и интерактивные задания превращают 
+                                «не хочу» в «а что там дальше?». Без переплат за репетиторов.
+                            </p>
+                            <button id="enterOrRegistration" class="cta-btn">Зарегистрировать ребёнка</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <div class="about_us">
+            <div class="about_us_text">
+                <h1>Кто мы?</h1>
+                <p>Проект объединил экспертов-предметников, методистов, дизайнеров и 
+                    IT-специалистов. Вместе мы превращаем сложные темы в видео, игры и 
+                    лабораторные, которые хочется открывать. Наша главная награда — когда 
+                    школьник говорит: «Теперь я понял!»
+                </p>
+                <p>Убедитесь сами: смотрите фото с наших уроков и знакомьтесь с командой.</p>
+                <button id="goToTeam">Познакомиться с командой</button>
+            </div>
+            <div class="gallery">
+                <img src="../Pictures/mechanic1.jpg">
+                <img src="../Pictures/mechanic2.jpg">
+                <img src="../Pictures/electro.jpg">
+                <img src="../Pictures/optic2.jpg">
+                <img src="../Pictures/lessons.jpg">
+                <img src="../Pictures/bashnya.jpg">
+            </div>
+        </div>
+        <div class="services">
+            <div class="element_services">
+                <h3>Курсы</h3>
+                <img src="../Pictures/lessonsTeplo.png">
+                <p>Видеоуроки, конспекты и практика по всем разделам школьной физики. 
+                    Системно, по ФГОС, без скуки. Выбирайте тему и стартуйте.
+                </p>
+                <button id="goToLessons">Выбрать курс</button>
+            </div>
+            <div class="element_services">
+                <h3>Игры</h3>
+                <p>Выполняй миссии, решай головоломки, зарабатывай баллы и открывай новые 
+                    уровни. Сам не заметишь, как выучишь формулы.
+                </p>
+                <button id="goToGameList">Выбрать игру</button>
+            </div>
+            <div class="element_services">
+                <h3>Цифровая лаборатория</h3>
+                <p>яни рычаги, меняй температуру, запускай маятник — и смотри, как меняются 
+                    законы физики в реальном времени. Все опыты прямо на экране.
+                </p>
+                <button id="goToLaboratory">Перейти в лабораторию</button>
+            </div>
+            <div class="element_services">
+                <h3>Настольные игры</h3>
+                <img src="../Pictures/game.png">
+                <p>Настольные игры по физике — готовая методика для повторения, закрепления 
+                    и увлекательного опроса. Играйте в классе и дома. Доставка по РФ.
+                </p>
+                <button id="goToShop">Перейти в магазин</button>
+            </div>
+        </div>
+        <div class="faq-container">
+    <h2 class="faq-title">Часто задаваемые вопросы</h2>
+
+    <!-- Категория: Ученикам -->
+    <details class="faq-category">
+      <summary>🎓 Ученикам</summary>
+      <div class="category-content">
+        <details class="faq-question">
+          <summary>
+            <span>Как записаться на курс по физике?</span>
+            <span class="question-icon"></span>
+          </summary>
+          <div class="faq-answer">
+            Зайдите в раздел «Курсы», выберите интересующую тему и нажмите «Записаться». После оплаты курс сразу появится в вашем личном кабинете.
+          </div>
+        </details>
+        <details class="faq-question">
+          <summary>
+            <span>Могу ли я пересматривать пройденные уроки?</span>
+            <span class="question-icon"></span>
+          </summary>
+          <div class="faq-answer">
+            Да, все оплаченные курсы остаются доступными в любое время. Вы можете пересматривать видео и задания без ограничений.
+          </div>
+        </details>
+        <details class="faq-question">
+          <summary>
+            <span>Как проверить свой прогресс?</span>
+            <span class="question-icon"></span>
+          </summary>
+          <div class="faq-answer">
+            В личном кабинете есть раздел «Прогресс», где показаны пройденные темы, результаты тестов и статистика по разделам физики.
+          </div>
+        </details>
+      </div>
+    </details>
+
+    <!-- Категория: Учителям -->
+    <details class="faq-category">
+      <summary>📚 Учителям</summary>
+      <div class="category-content">
+        <details class="faq-question">
+          <summary>
+            <span>Можно ли использовать платформу для домашних заданий?</span>
+            <span class="question-icon"></span>
+          </summary>
+          <div class="faq-answer">
+            Конечно. Вы можете назначать интерактивные задачи и тесты из нашей библиотеки, а также отслеживать выполнение учениками в реальном времени.
+          </div>
+        </details>
+        <details class="faq-question">
+          <summary>
+            <span>Как создать свой собственный курс?</span>
+            <span class="question-icon"></span>
+          </summary>
+          <div class="faq-answer">
+            В режиме «Конструктор» вы можете собрать курс из готовых модулей или загрузить собственные материалы. Все инструменты доступны в личном кабинете учителя.
+          </div>
+        </details>
+        <details class="faq-question">
+          <summary>
+            <span>Есть ли сертификация для педагогов?</span>
+            <span class="question-icon"></span>
+          </summary>
+          <div class="faq-answer">
+            Да, мы проводим регулярные вебинары и курсы повышения квалификации с выдачей удостоверений установленного образца.
+          </div>
+        </details>
+      </div>
+    </details>
+
+    <!-- Категория: Школам -->
+    <details class="faq-category">
+      <summary>🏫 Школам</summary>
+      <div class="category-content">
+        <details class="faq-question">
+          <summary>
+            <span>Как подключить всю школу к платформе?</span>
+            <span class="question-icon"></span>
+          </summary>
+          <div class="faq-answer">
+            Оставьте заявку на странице «Школам», и наш менеджер поможет оформить корпоративный договор и создаст аккаунты для всех учителей и учеников.
+          </div>
+        </details>
+        <details class="faq-question">
+          <summary>
+            <span>Предоставляете ли вы скидку для образовательных учреждений?</span>
+            <span class="question-icon"></span>
+          </summary>
+          <div class="faq-answer">
+            Да, действуют специальные тарифы при подключении от 50 учеников. Точные условия можно уточнить у менеджера.
+          </div>
+        </details>
+        <details class="faq-question">
+          <summary>
+            <span>Соответствует ли контент ФГОС?</span>
+            <span class="question-icon"></span>
+          </summary>
+          <div class="faq-answer">
+            Все учебные материалы разработаны с учетом актуальных стандартов ФГОС и одобрены экспертами предметной комиссии.
+          </div>
+        </details>
+      </div>
+    </details>
+
+    <!-- Категория: Родителям -->
+    <details class="faq-category">
+      <summary>👨‍👩‍👧 Родителям</summary>
+      <div class="category-content">
+        <details class="faq-question">
+          <summary>
+            <span>Могу ли я контролировать успеваемость ребёнка?</span>
+            <span class="question-icon"></span>
+          </summary>
+          <div class="faq-answer">
+            Да, в родительском кабинете вы видите все оценки, время занятий и прогресс по каждому предмету. Можно настроить уведомления на email.
+          </div>
+        </details>
+        <details class="faq-question">
+          <summary>
+            <span>С какого возраста можно начинать обучение?</span>
+            <span class="question-icon"></span>
+          </summary>
+          <div class="faq-answer">
+            Наши курсы рассчитаны на школьников с 7 по 11 класс. Для младших классов доступны отдельные вводные программы.
+          </div>
+        </details>
+        <details class="faq-question">
+          <summary>
+            <span>Как оплатить занятия?</span>
+            <span class="question-icon"></span>
+          </summary>
+          <div class="faq-answer">
+            Оплата принимается банковскими картами, через интернет-банкинг или по квитанции. Все платежи защищены.
+          </div>
+        </details>
+      </div>
+    </details>
+
+    <!-- Категория: Технические вопросы -->
+    <details class="faq-category">
+      <summary>⚙️ Технические вопросы</summary>
+      <div class="category-content">
+        <details class="faq-question">
+          <summary>
+            <span>Платформа не загружается, что делать?</span>
+            <span class="question-icon"></span>
+          </summary>
+          <div class="faq-answer">
+            Проверьте интернет-соединение, попробуйте очистить кеш браузера или использовать другой браузер. Если проблема сохраняется, напишите в поддержку.
+          </div>
+        </details>
+        <details class="faq-question">
+          <summary>
+            <span>Какие браузеры поддерживаются?</span>
+            <span class="question-icon"></span>
+          </summary>
+          <div class="faq-answer">
+            Мы рекомендуем Chrome, Firefox, Safari или Edge последних версий. Также работает на планшетах и смартфонах.
+          </div>
+        </details>
+        <details class="faq-question">
+          <summary>
+            <span>Как восстановить пароль?</span>
+            <span class="question-icon"></span>
+          </summary>
+          <div class="faq-answer">
+            Нажмите «Войти» → «Забыли пароль?» и введите email, указанный при регистрации. Инструкция придёт в течение минуты.
+          </div>
+        </details>
+      </div>
+    </details>
+  </div>
+        <div class="contacts">
+            <p>Номер телефона: +7(928)767-38-49</p>
+            <p>e-mail: akriuchkova@sfedu.ru</p>
+        </div>
+    </main>
+    <script src="../function/script.js" defer></script>
+</body>
+</html>
